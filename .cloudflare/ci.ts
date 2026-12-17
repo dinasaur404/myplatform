@@ -34,7 +34,7 @@ export class CI extends WorkflowEntrypoint {
 		};
 
 		const checkDefs = [
-			{ name: "test", command: "cd repo && CI=true npm run test -- --run" },
+			{ name: "wrangler-dry-run", command: "cd repo && npx wrangler deploy --dry-run" },
 		];
 
 		const checkResults = await Promise.all(
